@@ -3,7 +3,7 @@
  "package": "pyfastatools",
  "version": "1.0.0",
  "title": "مكتبة pyfastatools للغة APL",
- "description": "مكتبة pyfastatools للغة APL. كلمات عربية للغة APL تلف حزمة pyfastatools.",
+ "description": "أدوات ملفات FASTA بأسماء عربية: التقسيم والتعديل والإحصاء.",
  "entry": "pyfastatools_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
